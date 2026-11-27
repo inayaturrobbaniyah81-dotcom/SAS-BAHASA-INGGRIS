@@ -1,0 +1,8 @@
+{
+  "name": "SAS BAHASA INGGRIS",
+  "description": "SAS BAHASA INGGRIS",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
